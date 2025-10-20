@@ -103,10 +103,15 @@ kubectl get svc
 
 * **Frontend :**
   [http://a01010dc1bc444dd6b4c1f39877570d5-1461664018.us-east-1.elb.amazonaws.com](http://a01010dc1bc444dd6b4c1f39877570d5-1461664018.us-east-1.elb.amazonaws.com)
+  <img width="613" height="653" alt="image" src="https://github.com/user-attachments/assets/815d153c-e122-4418-9def-2a2990c9887b" />
+
 * **Backend :**
   [http://aa8ce2e1ead214341a15bdeca2e4a7e0-1116609328.us-east-1.elb.amazonaws.com:8080](http://aa8ce2e1ead214341a15bdeca2e4a7e0-1116609328.us-east-1.elb.amazonaws.com:8080)
 * **Grafana (Monitoring) :**
   [http://a6dd1ee38fca04f28a243ea93acd91fd-1926250368.us-east-1.elb.amazonaws.com/d/5fa81a1e-fe3a-44dc-abfd-e507edf23658/kubernetes-cluster-monitoring-via-prometheus](http://a6dd1ee38fca04f28a243ea93acd91fd-1926250368.us-east-1.elb.amazonaws.com/d/5fa81a1e-fe3a-44dc-abfd-e507edf23658/kubernetes-cluster-monitoring-via-prometheus)
+
+  <img width="1436" height="808" alt="image" src="https://github.com/user-attachments/assets/fcbdec08-b83a-4eb7-9859-b907c6437fc0" />
+
 
 ---
 
